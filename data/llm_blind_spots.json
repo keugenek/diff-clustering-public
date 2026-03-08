@@ -1,0 +1,665 @@
+{
+  "effects": [
+    {
+      "metric": "max_file_churn",
+      "mean_cohens_d": 0.0029,
+      "median_cohens_d": 0.0009,
+      "std_cohens_d": 0.078,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 0,
+      "n_worsened": 0,
+      "n_neutral": 45
+    },
+    {
+      "metric": "add_delete_ratio",
+      "mean_cohens_d": -0.0523,
+      "median_cohens_d": -0.0559,
+      "std_cohens_d": 0.1197,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 1,
+      "n_worsened": 5,
+      "n_neutral": 39
+    },
+    {
+      "metric": "file_churn_gini",
+      "mean_cohens_d": 0.0127,
+      "median_cohens_d": -0.0031,
+      "std_cohens_d": 0.2116,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 6,
+      "n_worsened": 6,
+      "n_neutral": 33
+    },
+    {
+      "metric": "ext_count",
+      "mean_cohens_d": 0.0982,
+      "median_cohens_d": 0.0671,
+      "std_cohens_d": 0.225,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 0,
+      "n_worsened": 0,
+      "n_neutral": 45
+    },
+    {
+      "metric": "total_churn",
+      "mean_cohens_d": -0.0034,
+      "median_cohens_d": -0.0137,
+      "std_cohens_d": 0.0668,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 0,
+      "n_worsened": 0,
+      "n_neutral": 45
+    },
+    {
+      "metric": "files_changed",
+      "mean_cohens_d": 0.0389,
+      "median_cohens_d": 0.0119,
+      "std_cohens_d": 0.1605,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 0,
+      "n_worsened": 5,
+      "n_neutral": 40
+    },
+    {
+      "metric": "test_ratio",
+      "mean_cohens_d": 0.0373,
+      "median_cohens_d": -0.0122,
+      "std_cohens_d": 0.191,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 8,
+      "n_worsened": 4,
+      "n_neutral": 33
+    },
+    {
+      "metric": "cross_boundary",
+      "mean_cohens_d": 0.0303,
+      "median_cohens_d": -0.0068,
+      "std_cohens_d": 0.1856,
+      "n_repos": 45,
+      "classification": "neutral",
+      "n_improved": 0,
+      "n_worsened": 0,
+      "n_neutral": 45
+    }
+  ],
+  "ai_adoption": [
+    {
+      "repo": "flask",
+      "n_pre_2023": 3462,
+      "n_post_2023": 360,
+      "bot_fraction": 0.1472,
+      "velocity_ratio": 0.4221,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.1472
+    },
+    {
+      "repo": "django",
+      "n_pre_2023": 10081,
+      "n_post_2023": 4889,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 1.5219,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.2609
+    },
+    {
+      "repo": "requests",
+      "n_pre_2023": 4731,
+      "n_post_2023": 195,
+      "bot_fraction": 0.1949,
+      "velocity_ratio": 0.1563,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.1949
+    },
+    {
+      "repo": "scikit-learn",
+      "n_pre_2023": 9636,
+      "n_post_2023": 5283,
+      "bot_fraction": 0.004,
+      "velocity_ratio": 1.0954,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0517
+    },
+    {
+      "repo": "pandas",
+      "n_pre_2023": 7684,
+      "n_post_2023": 7238,
+      "bot_fraction": 0.0115,
+      "velocity_ratio": 0.6704,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0115
+    },
+    {
+      "repo": "fastapi",
+      "n_pre_2023": 2557,
+      "n_post_2023": 4439,
+      "bot_fraction": 0.5039,
+      "velocity_ratio": 2.2245,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 1.1162
+    },
+    {
+      "repo": "poetry",
+      "n_pre_2023": 2805,
+      "n_post_2023": 1108,
+      "bot_fraction": 0.0523,
+      "velocity_ratio": 0.6072,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0523
+    },
+    {
+      "repo": "celery",
+      "n_pre_2023": 12103,
+      "n_post_2023": 957,
+      "bot_fraction": 0.1526,
+      "velocity_ratio": 0.3425,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.1526
+    },
+    {
+      "repo": "httpx",
+      "n_pre_2023": 1200,
+      "n_post_2023": 367,
+      "bot_fraction": 0.2316,
+      "velocity_ratio": 0.362,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.2316
+    },
+    {
+      "repo": "express",
+      "n_pre_2023": 5506,
+      "n_post_2023": 326,
+      "bot_fraction": 0.1104,
+      "velocity_ratio": 0.2573,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.1104
+    },
+    {
+      "repo": "core",
+      "n_pre_2023": 4611,
+      "n_post_2023": 4136,
+      "bot_fraction": 0.1117,
+      "velocity_ratio": 1.2096,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.2165
+    },
+    {
+      "repo": "svelte",
+      "n_pre_2023": 5386,
+      "n_post_2023": 5501,
+      "bot_fraction": 0.1158,
+      "velocity_ratio": 1.9765,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.604
+    },
+    {
+      "repo": "angular",
+      "n_pre_2023": 8,
+      "n_post_2023": 14978,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 1567.438,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 783.219
+    },
+    {
+      "repo": "nest",
+      "n_pre_2023": 7320,
+      "n_post_2023": 4394,
+      "bot_fraction": 0.6784,
+      "velocity_ratio": 1.1346,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.7457
+    },
+    {
+      "repo": "react-router",
+      "n_pre_2023": 6253,
+      "n_post_2023": 5600,
+      "bot_fraction": 0.0773,
+      "velocity_ratio": 2.45,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.8023
+    },
+    {
+      "repo": "webpack",
+      "n_pre_2023": 11022,
+      "n_post_2023": 2492,
+      "bot_fraction": 0.1192,
+      "velocity_ratio": 0.771,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.1192
+    },
+    {
+      "repo": "vite",
+      "n_pre_2023": 5239,
+      "n_post_2023": 4486,
+      "bot_fraction": 0.064,
+      "velocity_ratio": 0.7315,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.064
+    },
+    {
+      "repo": "minio",
+      "n_pre_2023": 9050,
+      "n_post_2023": 2332,
+      "bot_fraction": 0.0111,
+      "velocity_ratio": 0.6757,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0111
+    },
+    {
+      "repo": "ripgrep",
+      "n_pre_2023": 1698,
+      "n_post_2023": 486,
+      "bot_fraction": 0.0021,
+      "velocity_ratio": 0.6178,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0021
+    },
+    {
+      "repo": "tokio",
+      "n_pre_2023": 3222,
+      "n_post_2023": 1293,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 0.8159,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0
+    },
+    {
+      "repo": "fzf",
+      "n_pre_2023": 2138,
+      "n_post_2023": 1291,
+      "bot_fraction": 0.0589,
+      "velocity_ratio": 1.7544,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.4361
+    },
+    {
+      "repo": "caddy",
+      "n_pre_2023": 3471,
+      "n_post_2023": 1090,
+      "bot_fraction": 0.0294,
+      "velocity_ratio": 0.7909,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0294
+    },
+    {
+      "repo": "containerd",
+      "n_pre_2023": 8143,
+      "n_post_2023": 4153,
+      "bot_fraction": 0.1137,
+      "velocity_ratio": 1.1571,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.1922
+    },
+    {
+      "repo": "hyper",
+      "n_pre_2023": 2890,
+      "n_post_2023": 718,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 0.6634,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0
+    },
+    {
+      "repo": "spark",
+      "n_pre_2023": 1,
+      "n_post_2023": 14972,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 13.406,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 6.203
+    },
+    {
+      "repo": "spring-boot",
+      "n_pre_2023": 2532,
+      "n_post_2023": 12452,
+      "bot_fraction": 0.0064,
+      "velocity_ratio": 2.0252,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.519
+    },
+    {
+      "repo": "guava",
+      "n_pre_2023": 8012,
+      "n_post_2023": 1892,
+      "bot_fraction": 0.3177,
+      "velocity_ratio": 0.9948,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.3177
+    },
+    {
+      "repo": "opencv",
+      "n_pre_2023": 12389,
+      "n_post_2023": 2555,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 0.634,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0
+    },
+    {
+      "repo": "grpc",
+      "n_pre_2023": 4703,
+      "n_post_2023": 10250,
+      "bot_fraction": 0.0064,
+      "velocity_ratio": 1.8058,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.4094
+    },
+    {
+      "repo": "json",
+      "n_pre_2023": 3698,
+      "n_post_2023": 503,
+      "bot_fraction": 0.3022,
+      "velocity_ratio": 0.4132,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.3022
+    },
+    {
+      "repo": "protobuf",
+      "n_pre_2023": 4552,
+      "n_post_2023": 10398,
+      "bot_fraction": 0.0008,
+      "velocity_ratio": 3.499,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 1.2503
+    },
+    {
+      "repo": "kafka",
+      "n_pre_2023": 5255,
+      "n_post_2023": 9728,
+      "bot_fraction": 0.0995,
+      "velocity_ratio": 2.1158,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.6574
+    },
+    {
+      "repo": "neo4j",
+      "n_pre_2023": 5584,
+      "n_post_2023": 9404,
+      "bot_fraction": 0.0026,
+      "velocity_ratio": 1.9134,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.4592
+    },
+    {
+      "repo": "nhibernate-core",
+      "n_pre_2023": 8691,
+      "n_post_2023": 235,
+      "bot_fraction": 0.2,
+      "velocity_ratio": 0.1818,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.2
+    },
+    {
+      "repo": "aspnetcore",
+      "n_pre_2023": 7003,
+      "n_post_2023": 7862,
+      "bot_fraction": 0.338,
+      "velocity_ratio": 0.8197,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.338
+    },
+    {
+      "repo": "WSL",
+      "n_pre_2023": 143,
+      "n_post_2023": 2206,
+      "bot_fraction": 0.0009,
+      "velocity_ratio": 32.747,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 15.8744
+    },
+    {
+      "repo": "git",
+      "n_pre_2023": 6474,
+      "n_post_2023": 8517,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 4.5439,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 1.7719
+    },
+    {
+      "repo": "subversion",
+      "n_pre_2023": 13514,
+      "n_post_2023": 1061,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 0.227,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0
+    },
+    {
+      "repo": "TortoiseGit",
+      "n_pre_2023": 10523,
+      "n_post_2023": 772,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 0.3306,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.0
+    },
+    {
+      "repo": "neon",
+      "n_pre_2023": 596,
+      "n_post_2023": 14260,
+      "bot_fraction": 0.0084,
+      "velocity_ratio": 5.3,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 2.1584
+    },
+    {
+      "repo": "neovim",
+      "n_pre_2023": 3446,
+      "n_post_2023": 11544,
+      "bot_fraction": 0.0116,
+      "velocity_ratio": 3.8103,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 1.4167
+    },
+    {
+      "repo": "kubernetes",
+      "n_pre_2023": 114,
+      "n_post_2023": 14716,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 67.8381,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 33.419
+    },
+    {
+      "repo": "prometheus",
+      "n_pre_2023": 8638,
+      "n_post_2023": 5548,
+      "bot_fraction": 0.1314,
+      "velocity_ratio": 2.0518,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.6573
+    },
+    {
+      "repo": "godot",
+      "n_pre_2023": 122,
+      "n_post_2023": 14868,
+      "bot_fraction": 0.0001,
+      "velocity_ratio": 168.6264,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 83.8133
+    },
+    {
+      "repo": "jq",
+      "n_pre_2023": 1298,
+      "n_post_2023": 536,
+      "bot_fraction": 0.0858,
+      "velocity_ratio": 1.3368,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.2542
+    },
+    {
+      "repo": "sqlite",
+      "n_pre_2023": 8581,
+      "n_post_2023": 6419,
+      "bot_fraction": 0.0,
+      "velocity_ratio": 1.3981,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 0.199
+    },
+    {
+      "repo": "curl",
+      "n_pre_2023": 6643,
+      "n_post_2023": 8348,
+      "bot_fraction": 0.0276,
+      "velocity_ratio": 4.9014,
+      "gh_bot_pr_pct": 0.0,
+      "total_ai_signal": 1.9783
+    }
+  ],
+  "dose_response": [
+    {
+      "metric": "max_file_churn",
+      "high_ai_mean_d": 0.003,
+      "low_ai_mean_d": 0.0029,
+      "difference": 0.0001,
+      "u_stat": 270.0,
+      "u_p": 0.6905278856400963,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "add_delete_ratio",
+      "high_ai_mean_d": -0.0699,
+      "low_ai_mean_d": -0.0368,
+      "difference": -0.0332,
+      "u_stat": 217.0,
+      "u_p": 0.43251092514368816,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "file_churn_gini",
+      "high_ai_mean_d": 0.0279,
+      "low_ai_mean_d": -0.0006,
+      "difference": 0.0284,
+      "u_stat": 284.0,
+      "u_p": 0.4735901991712047,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "ext_count",
+      "high_ai_mean_d": 0.0709,
+      "low_ai_mean_d": 0.1221,
+      "difference": -0.0512,
+      "u_stat": 228.0,
+      "u_p": 0.5928963891063468,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "total_churn",
+      "high_ai_mean_d": -0.0049,
+      "low_ai_mean_d": -0.002,
+      "difference": -0.0029,
+      "u_stat": 270.0,
+      "u_p": 0.6905278856400963,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "files_changed",
+      "high_ai_mean_d": 0.0678,
+      "low_ai_mean_d": 0.0136,
+      "difference": 0.0542,
+      "u_stat": 283.0,
+      "u_p": 0.48774553404157883,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "test_ratio",
+      "high_ai_mean_d": -0.0151,
+      "low_ai_mean_d": 0.0832,
+      "difference": -0.0984,
+      "u_stat": 179.0,
+      "u_p": 0.09905914042433726,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    },
+    {
+      "metric": "cross_boundary",
+      "high_ai_mean_d": -0.0029,
+      "low_ai_mean_d": 0.0593,
+      "difference": -0.0622,
+      "u_stat": 205.0,
+      "u_p": 0.2900957321337637,
+      "significant": "False",
+      "n_high": 21,
+      "n_low": 24
+    }
+  ],
+  "harness_gaps": [
+    {
+      "metric": "max_file_churn",
+      "classification": "neutral",
+      "mean_effect": 0.0029,
+      "n_repos": 45,
+      "severity": "medium",
+      "recommendation": "Flag large single-file changes for architectural review"
+    },
+    {
+      "metric": "add_delete_ratio",
+      "classification": "neutral",
+      "mean_effect": -0.0523,
+      "n_repos": 45,
+      "severity": "medium",
+      "recommendation": "Track code growth vs cleanup ratio"
+    },
+    {
+      "metric": "file_churn_gini",
+      "classification": "neutral",
+      "mean_effect": 0.0127,
+      "n_repos": 45,
+      "severity": "medium",
+      "recommendation": "Monitor churn concentration \u2014 LLMs generate code in few files, increasing hotspot risk"
+    },
+    {
+      "metric": "ext_count",
+      "classification": "neutral",
+      "mean_effect": 0.0982,
+      "n_repos": 45,
+      "severity": "medium",
+      "recommendation": "Monitor multi-language commits for integration risk"
+    },
+    {
+      "metric": "total_churn",
+      "classification": "neutral",
+      "mean_effect": -0.0034,
+      "n_repos": 45,
+      "severity": "medium",
+      "recommendation": "Track commit size trends \u2014 LLMs may increase raw output without proportional quality"
+    },
+    {
+      "metric": "files_changed",
+      "classification": "neutral",
+      "mean_effect": 0.0389,
+      "n_repos": 45,
+      "severity": "medium",
+      "recommendation": "Alert on high file scatter \u2014 may indicate unfocused LLM-generated refactoring"
+    }
+  ],
+  "summary": {
+    "n_clean_repos": 49,
+    "n_event_repos": 10,
+    "n_metrics_improved": 0,
+    "n_metrics_neutral": 8,
+    "n_metrics_worsened": 0,
+    "n_harness_gaps": 6
+  }
+}

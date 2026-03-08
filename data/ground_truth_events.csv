@@ -1,0 +1,14 @@
+repo,event,quarter,type,description,source
+redis,SSPL license change + Valkey fork,2024-Q1,license_change,Redis switched to dual SSPL/SSPL license triggering Linux Foundation Valkey fork,https://github.com/redis/redis/pull/13157
+elasticsearch,SSPL license change,2021-Q1,license_change,Elastic changed Elasticsearch from Apache 2.0 to SSPL + Elastic License,https://www.elastic.co/blog/licensing-change
+elasticsearch,OpenSearch fork,2021-Q2,community_fork,AWS forked Elasticsearch as OpenSearch under Apache 2.0,https://github.com/opensearch-project/OpenSearch
+elasticsearch,AGPLv3 re-addition,2024-Q3,license_change,Elastic added AGPLv3 as license option alongside ELv2 and SSPL,https://www.elastic.co/blog/elasticsearch-is-open-source-again
+terraform,BSL license change,2023-Q3,license_change,HashiCorp changed Terraform from MPL 2.0 to Business Source License 1.1,https://www.hashicorp.com/blog/hashicorp-adopts-business-source-license
+next.js,App Router stability crisis,2023-Q2,quality_crisis,Next.js App Router promoted to stable but widespread reports of instability and breaking changes,https://github.com/vercel/next.js/issues/48748
+next.js,v15 breaking changes,2024-Q4,breaking_change,Next.js 15 introduced async request APIs and other breaking changes,https://nextjs.org/blog/next-15
+deno,2.0 RC breaking changes,2024-Q3,breaking_change,Deno 2.0 release candidate with major breaking changes including npm compat and permission model changes,https://deno.com/blog/v2.0-release-candidate
+react,React 19 release,2024-Q4,major_release,React 19 released with Actions Server Components and new hooks,https://react.dev/blog/2024/12/05/react-19
+go,1.22 semantic changes,2024-Q1,breaking_change,Go 1.22 changed for-loop variable semantics and added range-over-int,https://go.dev/blog/go1.22
+pytorch,2.0 major release,2023-Q1,major_release,PyTorch 2.0 released with torch.compile and major performance improvements,https://pytorch.org/blog/pytorch-2.0-release/
+grafana,10.2.3 unintended breakage,2023-Q4,quality_crisis,Grafana 10.2.3 patch release caused unintended dashboard breakage,https://github.com/grafana/grafana/issues/78449
+rust,2021 edition stabilized,2021-Q4,major_release,Rust 2021 edition stabilized with new edition-specific changes,https://blog.rust-lang.org/2021/10/21/Rust-1.56.0.html

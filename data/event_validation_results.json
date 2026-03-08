@@ -1,0 +1,1349 @@
+{
+  "events": {
+    "redis_2024-Q1": {
+      "repo": "redis",
+      "quarter": "2024-Q1",
+      "type": "license_change",
+      "description": "SSPL license change + Valkey fork",
+      "n_pre": 624,
+      "n_post": 656,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": 0.07383520950594122,
+          "ks_p": 0.05724071684124214,
+          "significant": "False",
+          "cohens_d": -0.054920097549567996,
+          "lead_time_quarters": 0,
+          "pre_mean": 237.01442307692307,
+          "post_mean": 130.3704268292683
+        },
+        "files_changed": {
+          "ks_stat": 0.07575046904315197,
+          "ks_p": 0.04756596362490906,
+          "significant": "True",
+          "cohens_d": -0.09369872175616005,
+          "lead_time_quarters": 0,
+          "pre_mean": 4.802884615384615,
+          "post_mean": 2.964939024390244
+        },
+        "add_delete_ratio": {
+          "ks_stat": 0.051555659787367106,
+          "ks_p": 0.34716216893716983,
+          "significant": "False",
+          "cohens_d": 0.05287334713674612,
+          "lead_time_quarters": 2,
+          "pre_mean": 0.7037569425966828,
+          "post_mean": 0.7157799495877253
+        },
+        "ext_count": {
+          "ks_stat": 0.06035021888680425,
+          "ks_p": 0.18434174981432858,
+          "significant": "False",
+          "cohens_d": -0.09059516826227722,
+          "lead_time_quarters": 0,
+          "pre_mean": 1.6794871794871795,
+          "post_mean": 1.5899390243902438
+        },
+        "max_file_churn": {
+          "ks_stat": 0.08907911194496561,
+          "ks_p": 0.01150629141180442,
+          "significant": "True",
+          "cohens_d": -0.011658862073033478,
+          "lead_time_quarters": 0,
+          "pre_mean": 77.87820512820512,
+          "post_mean": 72.58689024390245
+        },
+        "file_churn_gini": {
+          "ks_stat": 0.07242808005003126,
+          "ks_p": 0.06538441724246075,
+          "significant": "False",
+          "cohens_d": -0.07056642103001828,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.2025023923256772,
+          "post_mean": 0.1867910606595522
+        },
+        "test_ratio": {
+          "ks_stat": 0.046278924327704814,
+          "ks_p": 0.48080842258465795,
+          "significant": "False",
+          "cohens_d": -0.0811842523040602,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.264699455029406,
+          "post_mean": 0.23515415307447965
+        },
+        "cross_boundary": {
+          "ks_stat": 0.004025953721075672,
+          "ks_p": 1.0,
+          "significant": "False",
+          "cohens_d": -0.008791993652035165,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.30128205128205127,
+          "post_mean": 0.2972560975609756
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": 39
+      },
+      "pelt": {
+        "detected": true,
+        "change_points": [
+          "2012-Q4",
+          "2015-Q2",
+          "2017-Q4",
+          "2019-Q1",
+          "2021-Q3",
+          "2024-Q1",
+          "2025-Q2"
+        ],
+        "nearest_quarters": 0
+      },
+      "risk_change": {
+        "risk_change": -0.11600428216128539,
+        "pre_risk": 0.0,
+        "post_risk": -0.11600428216128539
+      }
+    },
+    "elasticsearch_2021-Q1": {
+      "repo": "elasticsearch",
+      "quarter": "2021-Q1",
+      "type": "license_change",
+      "description": "SSPL license change",
+      "n_pre": 0,
+      "n_post": 0,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": -1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    },
+    "elasticsearch_2021-Q2": {
+      "repo": "elasticsearch",
+      "quarter": "2021-Q2",
+      "type": "community_fork",
+      "description": "OpenSearch fork",
+      "n_pre": 0,
+      "n_post": 0,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": -1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    },
+    "elasticsearch_2024-Q3": {
+      "repo": "elasticsearch",
+      "quarter": "2024-Q3",
+      "type": "license_change",
+      "description": "AGPLv3 re-addition",
+      "n_pre": 0,
+      "n_post": 8543,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 224.8570759686293
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 7.083694252604471
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.7010383009251742
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 1.623668500526747
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 93.43837059580943
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.2494739887029707
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.5046654031826637
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.38101369542315344
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": -1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    },
+    "terraform_2023-Q3": {
+      "repo": "terraform",
+      "quarter": "2023-Q3",
+      "type": "license_change",
+      "description": "BSL license change",
+      "n_pre": 1746,
+      "n_post": 2704,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": 0.1071002528179372,
+          "ks_p": 4.707824797115341e-11,
+          "significant": "True",
+          "cohens_d": 0.051971264003164604,
+          "lead_time_quarters": 1,
+          "pre_mean": 190.27147766323023,
+          "post_mean": 267.6867603550296
+        },
+        "files_changed": {
+          "ks_stat": 0.10335415861783824,
+          "ks_p": 2.531595499835315e-10,
+          "significant": "True",
+          "cohens_d": 0.015995978285338715,
+          "lead_time_quarters": 1,
+          "pre_mean": 4.81729667812142,
+          "post_mean": 5.326923076923077
+        },
+        "add_delete_ratio": {
+          "ks_stat": 0.056268088682838883,
+          "ks_p": 0.0022996321513645912,
+          "significant": "True",
+          "cohens_d": 0.06979594380782483,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.6736564105482287,
+          "post_mean": 0.6919831196948336
+        },
+        "ext_count": {
+          "ks_stat": 0.04581096606275036,
+          "ks_p": 0.022378953126115292,
+          "significant": "True",
+          "cohens_d": 0.10716003271568708,
+          "lead_time_quarters": 1,
+          "pre_mean": 1.2600229095074456,
+          "post_mean": 1.3409763313609468
+        },
+        "max_file_churn": {
+          "ks_stat": 0.09216035638517796,
+          "ks_p": 2.694217612891568e-08,
+          "significant": "True",
+          "cohens_d": 0.07603107885006923,
+          "lead_time_quarters": 1,
+          "pre_mean": 89.9782359679267,
+          "post_mean": 149.1675295857988
+        },
+        "file_churn_gini": {
+          "ks_stat": 0.07126813951754475,
+          "ks_p": 3.900300536026444e-05,
+          "significant": "True",
+          "cohens_d": 0.14768362361490914,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.16827023773137958,
+          "post_mean": 0.20364526247887976
+        },
+        "test_ratio": {
+          "ks_stat": 0.08115591343188489,
+          "ks_p": 1.5705420963431543e-06,
+          "significant": "True",
+          "cohens_d": 0.13690326678405415,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.21002273349614337,
+          "post_mean": 0.2606650034101918
+        },
+        "cross_boundary": {
+          "ks_stat": 0.04152644760297417,
+          "ks_p": 0.049704485067585465,
+          "significant": "True",
+          "cohens_d": 0.09251292334238731,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.2554410080183276,
+          "post_mean": 0.2969674556213018
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": 13
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [
+          "2019-Q2"
+        ],
+        "nearest_quarters": 17
+      },
+      "risk_change": {
+        "risk_change": 0.16312915347004311,
+        "pre_risk": -1.6278184095305847e-17,
+        "post_risk": 0.1631291534700431
+      }
+    },
+    "next.js_2023-Q2": {
+      "repo": "next.js",
+      "quarter": "2023-Q2",
+      "type": "quality_crisis",
+      "description": "App Router stability crisis",
+      "n_pre": 0,
+      "n_post": 0,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": -1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    },
+    "next.js_2024-Q4": {
+      "repo": "next.js",
+      "quarter": "2024-Q4",
+      "type": "breaking_change",
+      "description": "v15 breaking changes",
+      "n_pre": 410,
+      "n_post": 12081,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": 0.14074489068704937,
+          "ks_p": 2.5277592081843117e-07,
+          "significant": "True",
+          "cohens_d": 0.05698827322853658,
+          "lead_time_quarters": 0,
+          "pre_mean": 233.44878048780487,
+          "post_mean": 759.1350053803493
+        },
+        "files_changed": {
+          "ks_stat": 0.11640774366521911,
+          "ks_p": 3.8277794532737217e-05,
+          "significant": "True",
+          "cohens_d": 0.14121787905590372,
+          "lead_time_quarters": 0,
+          "pre_mean": 6.519512195121951,
+          "post_mean": 10.328201307838755
+        },
+        "add_delete_ratio": {
+          "ks_stat": 0.15304075538892964,
+          "ks_p": 1.3867398192662468e-08,
+          "significant": "True",
+          "cohens_d": -0.20199682315324438,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.6713306805105057,
+          "post_mean": 0.6218438905060556
+        },
+        "ext_count": {
+          "ks_stat": 0.18041149073025375,
+          "ks_p": 8.880289436664729e-12,
+          "significant": "True",
+          "cohens_d": 0.25867715367290456,
+          "lead_time_quarters": 0,
+          "pre_mean": 1.451219512195122,
+          "post_mean": 1.7609469414783545
+        },
+        "max_file_churn": {
+          "ks_stat": 0.08172457860660065,
+          "ks_p": 0.00937783426206744,
+          "significant": "True",
+          "cohens_d": 0.10397773735003746,
+          "lead_time_quarters": 0,
+          "pre_mean": 95.59268292682927,
+          "post_mean": 265.13939243440115
+        },
+        "file_churn_gini": {
+          "ks_stat": 0.07001580793061468,
+          "ks_p": 0.03885114344091156,
+          "significant": "True",
+          "cohens_d": 0.11684439812253052,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.23834265283290357,
+          "post_mean": 0.26983577991764357
+        },
+        "test_ratio": {
+          "ks_stat": 0.15016120858998505,
+          "ks_p": 2.798158759187411e-08,
+          "significant": "True",
+          "cohens_d": 0.2551676618986153,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.1903673816727215,
+          "post_mean": 0.29639567744828943
+        },
+        "cross_boundary": {
+          "ks_stat": 0.06680980616610244,
+          "ks_p": 0.055185488359317025,
+          "significant": "False",
+          "cohens_d": 0.15385386486335054,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.1878048780487805,
+          "post_mean": 0.25461468421488287
+        }
+      },
+      "wasserstein_spike": {
+        "detected": true,
+        "rank": 1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 1.4105078504489792,
+        "pre_risk": 0.0,
+        "post_risk": 1.4105078504489792
+      }
+    },
+    "deno_2024-Q3": {
+      "repo": "deno",
+      "quarter": "2024-Q3",
+      "type": "breaking_change",
+      "description": "2.0 RC breaking changes",
+      "n_pre": 3118,
+      "n_post": 4097,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": 0.039204439863771784,
+          "ks_p": 0.008362110296718217,
+          "significant": "True",
+          "cohens_d": 0.02814449620325274,
+          "lead_time_quarters": 2,
+          "pre_mean": 297.4002565747274,
+          "post_mean": 438.1210641933122
+        },
+        "files_changed": {
+          "ks_stat": 0.059405942144183786,
+          "ks_p": 7.063165745290512e-06,
+          "significant": "True",
+          "cohens_d": 0.01675851967142439,
+          "lead_time_quarters": 1,
+          "pre_mean": 10.280628608082104,
+          "post_mean": 11.574566756163046
+        },
+        "add_delete_ratio": {
+          "ks_stat": 0.059283666782888274,
+          "ks_p": 7.436495575862427e-06,
+          "significant": "True",
+          "cohens_d": 0.07647734197307549,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.658143555359717,
+          "post_mean": 0.6768599088879258
+        },
+        "ext_count": {
+          "ks_stat": 0.07784329747059089,
+          "ks_p": 8.804550781627046e-10,
+          "significant": "True",
+          "cohens_d": 0.1816137483905717,
+          "lead_time_quarters": 1,
+          "pre_mean": 2.3203976908274533,
+          "post_mean": 2.660483280449109
+        },
+        "max_file_churn": {
+          "ks_stat": 0.042045267559939585,
+          "ks_p": 0.003682495122014996,
+          "significant": "True",
+          "cohens_d": 0.013534527963441869,
+          "lead_time_quarters": 2,
+          "pre_mean": 174.32809493264912,
+          "post_mean": 235.26336343666097
+        },
+        "file_churn_gini": {
+          "ks_stat": 0.04305963640223615,
+          "ks_p": 0.0027097858370089796,
+          "significant": "True",
+          "cohens_d": 0.06690186377296636,
+          "lead_time_quarters": 3,
+          "pre_mean": 0.3239817024868885,
+          "post_mean": 0.3414936423314677
+        },
+        "test_ratio": {
+          "ks_stat": 0.026780574280872924,
+          "ks_p": 0.15409857640660085,
+          "significant": "False",
+          "cohens_d": -0.014086027743843793,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.2925508514972577,
+          "post_mean": 0.2874671593985483
+        },
+        "cross_boundary": {
+          "ks_stat": 0.025476173291585403,
+          "ks_p": 0.19630168425266842,
+          "significant": "False",
+          "cohens_d": 0.05103909288847809,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.45926876202694034,
+          "post_mean": 0.48474493531852575
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": 16
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.09444303271389931,
+        "pre_risk": 0.0,
+        "post_risk": 0.09444303271389931
+      }
+    },
+    "react_2024-Q4": {
+      "repo": "react",
+      "quarter": "2024-Q4",
+      "type": "major_release",
+      "description": "React 19 release",
+      "n_pre": 3823,
+      "n_post": 5511,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": 0.2107450378770673,
+          "ks_p": 3.109436481256548e-88,
+          "significant": "True",
+          "cohens_d": -0.006380919877275121,
+          "lead_time_quarters": 1,
+          "pre_mean": 1491.1266021449123,
+          "post_mean": 1368.288332426057
+        },
+        "files_changed": {
+          "ks_stat": 0.18090535216158413,
+          "ks_p": 5.229602214958057e-65,
+          "significant": "True",
+          "cohens_d": 0.09831716371379742,
+          "lead_time_quarters": 1,
+          "pre_mean": 11.198796756473973,
+          "post_mean": 16.347305389221557
+        },
+        "add_delete_ratio": {
+          "ks_stat": 0.15437253806656775,
+          "ks_p": 2.1716773660978234e-47,
+          "significant": "True",
+          "cohens_d": 0.19640033654533373,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.6234168055789754,
+          "post_mean": 0.671674791733006
+        },
+        "ext_count": {
+          "ks_stat": 0.21545447378374774,
+          "ks_p": 3.115829344052229e-92,
+          "significant": "True",
+          "cohens_d": 0.36161074170106966,
+          "lead_time_quarters": 2,
+          "pre_mean": 1.4297671985351819,
+          "post_mean": 1.8688078388677192
+        },
+        "max_file_churn": {
+          "ks_stat": 0.1712623548470557,
+          "ks_p": 2.821411089330406e-58,
+          "significant": "True",
+          "cohens_d": -0.008700591987900594,
+          "lead_time_quarters": 1,
+          "pre_mean": 364.8694742348941,
+          "post_mean": 336.1346398112865
+        },
+        "file_churn_gini": {
+          "ks_stat": 0.20504906055959324,
+          "ks_p": 1.6104181895365942e-83,
+          "significant": "True",
+          "cohens_d": 0.3653439504772331,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.2911464161861001,
+          "post_mean": 0.3805478939578424
+        },
+        "test_ratio": {
+          "ks_stat": 0.14881771899569943,
+          "ks_p": 4.643020355585391e-44,
+          "significant": "True",
+          "cohens_d": -0.21952105899965343,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.38008622164179323,
+          "post_mean": 0.30221432723978225
+        },
+        "cross_boundary": {
+          "ks_stat": 0.002352890585319267,
+          "ks_p": 1.0,
+          "significant": "False",
+          "cohens_d": -0.004786808759530666,
+          "lead_time_quarters": 3,
+          "pre_mean": 0.5929897985874967,
+          "post_mean": 0.5906369080021775
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": 21
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [
+          "2023-Q2"
+        ],
+        "nearest_quarters": 6
+      },
+      "risk_change": {
+        "risk_change": 0.07361084343822766,
+        "pre_risk": -7.434399537118495e-18,
+        "post_risk": 0.07361084343822764
+      }
+    },
+    "go_2024-Q1": {
+      "repo": "go",
+      "quarter": "2024-Q1",
+      "type": "breaking_change",
+      "description": "1.22 semantic changes",
+      "n_pre": 4090,
+      "n_post": 4156,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": 0.024572362460613107,
+          "ks_p": 0.16202577865193185,
+          "significant": "False",
+          "cohens_d": 0.005118258860347483,
+          "lead_time_quarters": 3,
+          "pre_mean": 175.53447432762837,
+          "post_mean": 182.69898941289702
+        },
+        "files_changed": {
+          "ks_stat": 0.020705446039661044,
+          "ks_p": 0.3333382603464839,
+          "significant": "False",
+          "cohens_d": -0.00843447494435823,
+          "lead_time_quarters": 0,
+          "pre_mean": 4.3667481662591685,
+          "post_mean": 4.272858517805583
+        },
+        "add_delete_ratio": {
+          "ks_stat": 0.05983725182432798,
+          "ks_p": 7.283992480560601e-07,
+          "significant": "True",
+          "cohens_d": 0.13179318679898186,
+          "lead_time_quarters": 3,
+          "pre_mean": 0.6454729307389917,
+          "post_mean": 0.6818112136424679
+        },
+        "ext_count": {
+          "ks_stat": 0.031105233309252127,
+          "ks_p": 0.03595674130133163,
+          "significant": "True",
+          "cohens_d": 0.09396476767784492,
+          "lead_time_quarters": 0,
+          "pre_mean": 1.224205378973105,
+          "post_mean": 1.2884985563041387
+        },
+        "max_file_churn": {
+          "ks_stat": 0.020213742290287585,
+          "ks_p": 0.3618437889814966,
+          "significant": "False",
+          "cohens_d": 0.029586904433525178,
+          "lead_time_quarters": 3,
+          "pre_mean": 86.09070904645476,
+          "post_mean": 111.51997112608277
+        },
+        "file_churn_gini": {
+          "ks_stat": 0.030674830745191797,
+          "ks_p": 0.040139337897232834,
+          "significant": "True",
+          "cohens_d": 0.050235138348245084,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.210859982086843,
+          "post_mean": 0.2226281777803529
+        },
+        "test_ratio": {
+          "ks_stat": 0.025776736611985852,
+          "ks_p": 0.12607512397303564,
+          "significant": "False",
+          "cohens_d": 0.03882862224059801,
+          "lead_time_quarters": 1,
+          "pre_mean": 0.3329958586147379,
+          "post_mean": 0.34870847741944005
+        },
+        "cross_boundary": {
+          "ks_stat": 0.01481441389713167,
+          "ks_p": 0.7478374561655061,
+          "significant": "False",
+          "cohens_d": 0.03056158462005909,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.37017114914425425,
+          "post_mean": 0.3849855630413859
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": 6
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [
+          "2020-Q3",
+          "2021-Q4"
+        ],
+        "nearest_quarters": 9
+      },
+      "risk_change": {
+        "risk_change": 0.03413419948849118,
+        "pre_risk": 2.779629284147091e-17,
+        "post_risk": 0.03413419948849121
+      }
+    },
+    "pytorch_2023-Q1": {
+      "repo": "pytorch",
+      "quarter": "2023-Q1",
+      "type": "major_release",
+      "description": "2.0 major release",
+      "n_pre": 0,
+      "n_post": 0,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": NaN
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": -1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    },
+    "grafana_2023-Q4": {
+      "repo": "grafana",
+      "quarter": "2023-Q4",
+      "type": "quality_crisis",
+      "description": "10.2.3 unintended breakage",
+      "n_pre": 0,
+      "n_post": 156,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 142.28205128205127
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 2.4423076923076925
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.6034396208938579
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 1.4615384615384615
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 132.01282051282053
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.18882082402544995
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.06986318023532281
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": NaN,
+          "post_mean": 0.07692307692307693
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": -1
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [],
+        "nearest_quarters": -1
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    },
+    "rust_2021-Q4": {
+      "repo": "rust",
+      "quarter": "2021-Q4",
+      "type": "major_release",
+      "description": "2021 edition stabilized",
+      "n_pre": 1,
+      "n_post": 6,
+      "metrics": {
+        "total_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 29.0,
+          "post_mean": 105.66666666666667
+        },
+        "files_changed": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 1.0,
+          "post_mean": 10.0
+        },
+        "add_delete_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.0,
+          "post_mean": 0.6193918058157374
+        },
+        "ext_count": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 1.0,
+          "post_mean": 2.0
+        },
+        "max_file_churn": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 29.0,
+          "post_mean": 47.333333333333336
+        },
+        "file_churn_gini": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.0,
+          "post_mean": 0.47471197621106015
+        },
+        "test_ratio": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.0,
+          "post_mean": 0.4103582863307347
+        },
+        "cross_boundary": {
+          "ks_stat": NaN,
+          "ks_p": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "lead_time_quarters": 0,
+          "pre_mean": 0.0,
+          "post_mean": 0.8333333333333334
+        }
+      },
+      "wasserstein_spike": {
+        "detected": false,
+        "rank": 17
+      },
+      "pelt": {
+        "detected": false,
+        "change_points": [
+          "2023-Q1"
+        ],
+        "nearest_quarters": 5
+      },
+      "risk_change": {
+        "risk_change": 0.0
+      }
+    }
+  },
+  "metric_rankings": [
+    {
+      "metric": "max_file_churn",
+      "detection_rate": 0.385,
+      "events_detected": 5,
+      "events_total": 13,
+      "mean_lead_time": 1.75,
+      "leading_events": 4,
+      "predictive_score": 1.058,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "add_delete_ratio",
+      "detection_rate": 0.385,
+      "events_detected": 5,
+      "events_total": 13,
+      "mean_lead_time": 1.6,
+      "leading_events": 5,
+      "predictive_score": 1.0,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "file_churn_gini",
+      "detection_rate": 0.385,
+      "events_detected": 5,
+      "events_total": 13,
+      "mean_lead_time": 1.5,
+      "leading_events": 4,
+      "predictive_score": 0.962,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "ext_count",
+      "detection_rate": 0.385,
+      "events_detected": 5,
+      "events_total": 13,
+      "mean_lead_time": 1.33,
+      "leading_events": 3,
+      "predictive_score": 0.897,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "total_churn",
+      "detection_rate": 0.308,
+      "events_detected": 4,
+      "events_total": 13,
+      "mean_lead_time": 1.75,
+      "leading_events": 4,
+      "predictive_score": 0.846,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "files_changed",
+      "detection_rate": 0.385,
+      "events_detected": 5,
+      "events_total": 13,
+      "mean_lead_time": 1.0,
+      "leading_events": 3,
+      "predictive_score": 0.769,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "test_ratio",
+      "detection_rate": 0.231,
+      "events_detected": 3,
+      "events_total": 13,
+      "mean_lead_time": 1.0,
+      "leading_events": 5,
+      "predictive_score": 0.462,
+      "indicator_type": "leading"
+    },
+    {
+      "metric": "cross_boundary",
+      "detection_rate": 0.077,
+      "events_detected": 1,
+      "events_total": 13,
+      "mean_lead_time": 1.5,
+      "leading_events": 4,
+      "predictive_score": 0.192,
+      "indicator_type": "leading"
+    }
+  ],
+  "summary": {
+    "total_events": 13,
+    "metrics_tested": 8,
+    "top_leading_indicators": [
+      "max_file_churn",
+      "add_delete_ratio",
+      "file_churn_gini",
+      "ext_count",
+      "total_churn"
+    ],
+    "top_lagging_indicators": []
+  }
+}
